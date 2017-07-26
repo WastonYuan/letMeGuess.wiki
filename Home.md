@@ -4,7 +4,7 @@ Welcome to the letMeGuess wiki!
 
 1. etl
 
-异常travel_time过滤(考虑最近道路与最近时间)
+1.1异常travel_time过滤(考虑最近道路与最近时间)
 
 输入：data/origin/*
 
@@ -15,8 +15,8 @@ Welcome to the letMeGuess wiki!
 
 2. feat
 
-1.时间特征
-2.道路特征
+2.1时间特征
+2.2道路特征
 
 输入:
 1.data/origin
@@ -29,8 +29,7 @@ Welcome to the letMeGuess wiki!
 
 3. train
 
-1.每个links训练一个xgb model
-2.xgb调参数
+3.1每个links训练一个xgb model并调参数
 
 输入：data/mid
 输出：data/mid/model_[linkid].model
